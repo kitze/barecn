@@ -273,7 +273,7 @@ export function kitzeConfirm({
       ? h(
           "div",
           "space-y-2",
-          `<label class="label text-xs text-muted-foreground">Type <code class="font-mono font-semibold text-foreground">${esc(
+          `<label class="label text-xs text-muted-foreground">Type <code class="font-mono font-semibold text-foreground select-all">${esc(
             confirmationText
           )}</code> to confirm</label><input type="text" class="input" placeholder="${esc(confirmationText)}" autocomplete="off" />`
         )
